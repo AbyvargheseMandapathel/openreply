@@ -24,6 +24,8 @@ x-app: &app
     FACEBOOK_APP_SECRET: ${FACEBOOK_APP_SECRET:-}
     META_APP_ID: ${META_APP_ID:-}
     META_LOGIN_CONFIG_ID: ${META_LOGIN_CONFIG_ID:-}
+    # Spaces out comment DMs per account (e.g. 60 = one a minute). Empty = no pacing.
+    COMMENT_DM_MAX_PER_HOUR: ${COMMENT_DM_MAX_PER_HOUR:-}
   depends_on:
     postgres:
       condition: service_healthy
